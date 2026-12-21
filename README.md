@@ -1,5 +1,12 @@
 # FlightRandomizer
 
+> [!WARNING]
+> **This project has been retired and is no longer maintained (December 2026).**
+>
+> The application relied on an unofficial FlightRadar24 API, which is no longer accessible to it, so it can no longer fetch airports or flights. The hosted version has been discontinued.
+>
+> The source code is kept for reference only. Its dependencies are outdated and have known security vulnerabilities, so do not deploy it as is.
+
 Small Next.js application that can randomly select a flight of a specific airline departing from a selected airport.
 
 ## Info
